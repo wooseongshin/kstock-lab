@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "exportedAt": "2026-02-28T00:00:00Z"
+  },
+  "tokens": {
+    "color": {
+      "primary": "#0055ff"
+    }
+  },
+  "components": [
+    {
+      "name": "HealthBadge",
+      "type": "status"
+    }
+  ],
+  "screens": [
+    {
+      "name": "Home",
+      "components": ["HealthBadge"]
+    }
+  ]
+}

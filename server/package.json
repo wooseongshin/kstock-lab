@@ -1,0 +1,7 @@
+{
+  "name": "kstock-lab-server",
+  "private": true,
+  "scripts": {
+    "start:dev": "node src/server.js"
+  }
+}
